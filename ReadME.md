@@ -22,10 +22,6 @@ if face any permission issue to run the enviroment then run:
 
     Set-ExecutionPolicy RemoteSigned -Scope Process
 
-now, for install flash we have to run:
-
-    pip install flash
-
 now we have to run this command for open notepad:
 
     notepad app.py
@@ -42,9 +38,12 @@ in the notepad we have to type :
     if __name__ == "__main__":
     app.run(port=5000)
 
+now, for install flash we have to run:
 
+    pip install flash
 
 for run the app.py file we have to run
+
     python app.py
 
 
