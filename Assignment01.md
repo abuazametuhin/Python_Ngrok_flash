@@ -5,7 +5,7 @@ Screenshot 01
 here we can see the python is running.
 
 Screenshot 02
-![image alt](image/127.0.0.1.png)
+![image alt](image/127.0.01.png)
 ![image alt](image/Flash.png)
 here we can see the localhost is running.
 
